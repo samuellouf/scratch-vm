@@ -42,6 +42,8 @@
     "scratch-parser": "github:TurboWarp/scratch-parser#master",
     "scratch-sb1-converter": "0.2.7",
     "scratch-translate-extension-languages": "^1.0.7",
+    "spessasynth_core": "^4.4.12",
+    "spessasynth_lib": "^4.4.10",
     "text-encoding": "0.7.0",
     "uuid": "8.3.2",
     "worker-loader": "^1.1.1"
